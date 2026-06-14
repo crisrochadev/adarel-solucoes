@@ -1,25 +1,22 @@
-// Quasar SCSS (& Sass) Variables
-// --------------------------------------------------
-// To customize the look and feel of this app, you can override
-// the Sass/SCSS variables found in Quasar's source Sass/SCSS files.
+@import url('https://fonts.googleapis.com/css2?family=Bungee&family=Playwrite+GB+J:ital,wght@0,100..400;1,100..400&family=Pliant:ital,wght@0,100..900;1,100..900&display=swap');
+$primary: #FF927D;
+$secondary: #ff7d88;
+$accent: #FFF35F;
 
-// Check documentation for full list of Quasar variables
+$dark: #1d1d1d;
+$dark-page: #121212;
 
-// Your own variables (that are declared here) and Quasar's own
-// ones will be available out of the box in your .vue/.scss/.sass files
+$positive: #21ba45;
+$negative: #c10015;
+$info: #31ccec;
+$warning: #f2c037;
 
-// It's highly recommended to change the default colors
-// to match your app's branding.
-// Tip: Use the "Theme Builder" on Quasar's documentation website.
+$bg-color: #f7f2f2;
 
-$primary   : #1976D2;
-$secondary : #26A69A;
-$accent    : #9C27B0;
+$title-font: "Bungee", sans-serif;
+$text-font: "Pliant", sans-serif;
+$emmend-font: "Playwrite GB J", cursive;
 
-$dark      : #1D1D1D;
-$dark-page : #121212;
-
-$positive  : #21BA45;
-$negative  : #C10015;
-$info      : #31CCEC;
-$warning   : #F2C037;
+*{
+    font-family: $text-font;
+}
